@@ -1,0 +1,30 @@
+C:\Users\Ahmed\source\repos\super market\super market\bin\Debug\super market.exe.config
+C:\Users\Ahmed\source\repos\super market\super market\bin\Debug\super market.exe
+C:\Users\Ahmed\source\repos\super market\super market\bin\Debug\super market.pdb
+C:\Users\Ahmed\source\repos\super market\super market\bin\Debug\Guna.UI2.dll
+C:\Users\Ahmed\source\repos\super market\super market\obj\Debug\super market.csproj.AssemblyReference.cache
+C:\Users\Ahmed\source\repos\super market\super market\obj\Debug\super_market.Properties.Resources.resources
+C:\Users\Ahmed\source\repos\super market\super market\obj\Debug\super market.csproj.GenerateResource.cache
+C:\Users\Ahmed\source\repos\super market\super market\obj\Debug\super market.csproj.CoreCompileInputs.cache
+C:\Users\Ahmed\source\repos\super market\super market\obj\Debug\super ma.0D46E682.Up2Date
+C:\Users\Ahmed\source\repos\super market\super market\obj\Debug\super market.exe
+C:\Users\Ahmed\source\repos\super market\super market\obj\Debug\super market.pdb
+C:\Users\Ahmed\source\repos\super market\super market\obj\Debug\super_market.LOGIN_Form.resources
+C:\Users\Ahmed\source\repos\super market\super market\obj\Debug\super_market.splash_Form.resources
+C:\Users\Ahmed\source\repos\super market\super market\obj\Debug\super_market.CategoryForm.resources
+C:\Users\Ahmed\source\repos\super market\super market\obj\Debug\super_market.Product_Form.resources
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\bin\Debug\super market.exe.config
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\bin\Debug\super market.exe
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\bin\Debug\super market.pdb
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\bin\Debug\Guna.UI2.dll
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\obj\Debug\super market.csproj.AssemblyReference.cache
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\obj\Debug\super_market.CategoryForm.resources
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\obj\Debug\super_market.LOGIN_Form.resources
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\obj\Debug\super_market.Product_Form.resources
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\obj\Debug\super_market.Properties.Resources.resources
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\obj\Debug\super_market.splash_Form.resources
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\obj\Debug\super market.csproj.GenerateResource.cache
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\obj\Debug\super market.csproj.CoreCompileInputs.cache
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\obj\Debug\super ma.0D46E682.Up2Date
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\obj\Debug\super market.exe
+E:\computer science\CS 2\Semester 2\system analysis and design\project\super-market-main\super market\obj\Debug\super market.pdb
